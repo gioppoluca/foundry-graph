@@ -56,7 +56,7 @@
   "readme": "README.md",
   "media": [
     {
-      "type": "icon",
+      "type": "setup",
       "url": "https://raw.githubusercontent.com/gioppoluca/foundry-graph/master/img/banner.jpg"
     }
   ]
